@@ -1,7 +1,6 @@
 {
     "name": "pixelvide/laravel-sms-gateway",
     "description": "Pixelvide SMS Gateway",
-    "version": "2.2.0",
     "type": "package",
     "license": "GPL-3.0-or-later",
     "authors": [
